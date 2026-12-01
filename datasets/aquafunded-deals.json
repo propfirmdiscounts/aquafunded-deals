@@ -1,5 +1,45 @@
 [
   {
+    "deal_id": 13549,
+    "title": "35% Off Every CFD Account This Week",
+    "offer_type": "coupon",
+    "discount_value": "35%",
+    "scope": [
+      "Cfd Accounts (150% Fee Refund After The 4Th Payout)"
+    ],
+    "date_published": "2026-11-30",
+    "date_exp": "Limited time",
+    "event": "Cyber Monday",
+    "last_verified": "2026-11-30",
+    "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-35-off-cfd-accounts-fee-refund/",
+    "prop_firm": "AquaFunded",
+    "prop_firm_slug": "aquafunded",
+    "standing_code": "PFD",
+    "standing_discount": "35%",
+    "activation_link": "https://propfirmdiscount.com/go/aquafunded",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/aquafunded/"
+  },
+  {
+    "deal_id": 13532,
+    "title": "35% Off Every Account This Cyber Monday",
+    "offer_type": "deal",
+    "discount_value": "35%",
+    "scope": [
+      "All Accounts (150% Refund On Cfd Accounts Only)"
+    ],
+    "date_published": "2026-11-30",
+    "date_exp": "Limited time",
+    "event": "Cyber Monday",
+    "last_verified": "2026-11-30",
+    "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-cyber-monday-35-off-all-accounts/",
+    "prop_firm": "AquaFunded",
+    "prop_firm_slug": "aquafunded",
+    "standing_code": "PFD",
+    "standing_discount": "35%",
+    "activation_link": "https://propfirmdiscount.com/go/aquafunded",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/aquafunded/"
+  },
+  {
     "deal_id": 13486,
     "title": "Thanksgiving: 40% Off Every Account + Refund",
     "offer_type": "coupon",
