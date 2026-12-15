@@ -10,7 +10,7 @@ As of December 2026, the verified AquaFunded discount code is PFD — 30% OFF, w
 - Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-12-11
-- Trustpilot: [1.9/5 (1240 reviews)](https://www.trustpilot.com/review/aquafunded.com)
+- Trustpilot: [1.9/5 (1242 reviews)](https://www.trustpilot.com/review/aquafunded.com)
 - GitHub repository: [AquaFunded Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/aquafunded-deals)
 - Activate: [Activate AquaFunded Discount Code](https://propfirmdiscount.com/go/aquafunded)
 - Firm page: [AquaFunded Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/aquafunded/)
@@ -52,8 +52,8 @@ Total deals tracked: **71**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-12-11 | AquaFunded: Third Birthday Account Offer | 30% off | 2026-12-14 | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-3rd-anniversary-30-off-every-account/) |
-| 2026-11-30 | AquaFunded: 35% Off Every CFD Account This Week | 35% off | Limited time | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-35-off-cfd-accounts-fee-refund/) |
-| 2026-11-30 | AquaFunded: 35% Off Every Account This Cyber Monday | 35% off | Limited time | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-cyber-monday-35-off-all-accounts/) |
+| 2026-11-30 | AquaFunded: 35% Off Every CFD Account This Week | 35% off | Ended | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-35-off-cfd-accounts-fee-refund/) |
+| 2026-11-30 | AquaFunded: 35% Off Every Account This Cyber Monday | 35% off | Ended | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-cyber-monday-35-off-all-accounts/) |
 | 2026-11-26 | AquaFunded: Thanksgiving: 40% Off Every Account + Refund | 40% off | Ended | Thanksgiving | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-thanksgiving-40-off-every-account/) |
 | 2026-11-24 | AquaFunded: 40% Off, 200% Fee Refund Terms | 40% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-mega-sale-40-off-every-account/) |
 | 2026-11-17 | AquaFunded: Black Friday 35% Off | 35% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-black-friday-35-off-every-account/) |
