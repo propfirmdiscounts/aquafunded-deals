@@ -1,16 +1,16 @@
 # AquaFunded Discount Code, Deals History & Dataset
 
-As of December 2026, the verified AquaFunded discount code is PFD — 30% OFF, which can be applied on the checkout page anytime. The newest is "$2.5K Instant Account Entry For $10".
+As of December 2026, the verified AquaFunded discount code is PFD — 35% OFF, which can be applied on the checkout page anytime. The newest is "$2.5K Instant Account Entry For $10".
 
 > At AquaFunded, we’re more than just a prop firm, we’re your partner in creating a successful trading future. Committed to transparency and steadfast support, we empower traders with funded accounts to confidently navigate the financial markets. Join a community where expertise meets opportunity, and together, let’s forge a path to lasting financial success
 >
 > — AquaFunded, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/aquafunded.com)
 
 - Code: PFD
-- Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 35% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-12-16
-- Trustpilot: [1.9/5 (1242 reviews)](https://www.trustpilot.com/review/aquafunded.com)
+- Trustpilot: [1.8/5 (1201 reviews)](https://www.trustpilot.com/review/aquafunded.com)
 - GitHub repository: [AquaFunded Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/aquafunded-deals)
 - Activate: [Activate AquaFunded Discount Code](https://propfirmdiscount.com/go/aquafunded)
 - Firm page: [AquaFunded Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/aquafunded/)
@@ -31,7 +31,7 @@ As of December 2026, the verified AquaFunded discount code is PFD — 30% OFF, w
 
 **What is the AquaFunded discount code?**
 
-PFD. It is verified by PropFirmDiscount.com and takes 30% off AquaFunded challenges and accounts.
+PFD. It is verified by PropFirmDiscount.com and takes 35% off AquaFunded challenges and accounts.
 
 **Does the AquaFunded discount code expire?**
 
