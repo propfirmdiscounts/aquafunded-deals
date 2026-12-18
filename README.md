@@ -2,7 +2,7 @@
 
 As of December 2026, the verified AquaFunded discount code is PFD — 35% OFF, which can be applied on the checkout page anytime. The newest is "$2.5K Instant Account Entry For $10".
 
-> At AquaFunded, we’re more than just a prop firm, we’re your partner in creating a successful trading future. Committed to transparency and steadfast support, we empower traders with funded accounts to confidently navigate the financial markets. Join a community where expertise meets opportunity, and together, let’s forge a path to lasting financial success
+> AquaFunded's Forex/CFD range is laid out here through company information, contact details and trader reviews, with official regular fees listed by account type and size. Instant Standard, Pro and Flex accounts sit beside One Step Standard, Flex and Turbo and Two Step Standard, Pro and Elite evaluations, letting traders compare entry fee against profit target, drawdown, consistency, profit split and payout timing for each route. Current deals and discount codes are listed on the separate AquaFunded deals page.
 >
 > — AquaFunded, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/aquafunded.com)
 
