@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13967,
+    "title": "Christmas Door 7: 40% Off Futures",
+    "offer_type": "coupon",
+    "discount_value": "40%",
+    "scope": [
+      "All Futures Accounts, Instant, Flex, Daily, Bolt, Christmas Door 7"
+    ],
+    "date_published": "2026-12-21",
+    "date_exp": "2026-12-21",
+    "event": "Christmas",
+    "last_verified": "2026-12-21",
+    "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-door-7-40-off-futures-accounts/",
+    "prop_firm": "AquaFunded",
+    "prop_firm_slug": "aquafunded",
+    "standing_code": "PFD",
+    "standing_discount": "35%",
+    "activation_link": "https://propfirmdiscount.com/go/aquafunded",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/aquafunded/"
+  },
+  {
     "deal_id": 13875,
     "title": "$2.5K Instant Account Entry For $10",
     "offer_type": "coupon",
