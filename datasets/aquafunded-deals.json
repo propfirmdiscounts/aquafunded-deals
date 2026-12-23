@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 14045,
+    "title": "Perps Launch 40% Off",
+    "offer_type": "deal",
+    "discount_value": "40%",
+    "scope": [
+      "Aquafunded Perps Founding Launch Entry, 170+ Assets"
+    ],
+    "date_published": "2026-12-23",
+    "date_exp": "2026-12-25",
+    "event": "Flash Sale",
+    "last_verified": "2026-12-23",
+    "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-perps-launch-40-off-founding-entry/",
+    "prop_firm": "AquaFunded",
+    "prop_firm_slug": "aquafunded",
+    "standing_code": "PFD",
+    "standing_discount": "35%",
+    "activation_link": "https://propfirmdiscount.com/go/aquafunded",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/aquafunded/"
+  },
+  {
     "deal_id": 13967,
     "title": "Christmas Door 7: 40% Off Futures",
     "offer_type": "coupon",
@@ -48,7 +68,7 @@
       "Every Cfd And Futures Account, All Sizes"
     ],
     "date_published": "2026-12-15",
-    "date_exp": "Limited time",
+    "date_exp": "Ended",
     "event": "Christmas",
     "last_verified": "2026-12-15",
     "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-christmas-35-off-every-account/",
