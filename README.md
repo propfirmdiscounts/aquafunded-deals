@@ -20,7 +20,7 @@ As of December 2026, the verified AquaFunded discount code is PFD — 35% OFF, w
 ## Latest AquaFunded deal: Perps Launch 40% Off
 
 - Published: 2026-12-23
-- Offer ends: 2026-12-25
+- Offer ends: 2026-12-25 (ended)
 - Offer: 40% off
 - Event: Flash Sale
 - Scope: Aquafunded Perps Founding Launch Entry, 170+ Assets
@@ -39,7 +39,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current AquaFunded deal?**
 
-**Perps Launch 40% Off** — published 2026-12-23. Offer ends: 2026-12-25. The offer is 40% off.
+**Perps Launch 40% Off** — published 2026-12-23. Offer ends: 2026-12-25 (ended). The offer is 40% off.
 
 ---
 
@@ -51,7 +51,7 @@ Total deals tracked: **75**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-23 | AquaFunded: Perps Launch 40% Off | 40% off | 2026-12-25 | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-perps-launch-40-off-founding-entry/) |
+| 2026-12-23 | AquaFunded: Perps Launch 40% Off | 40% off | 2026-12-25 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-perps-launch-40-off-founding-entry/) |
 | 2026-12-21 | AquaFunded: Christmas Door 7: 40% Off Futures | 40% off | 2026-12-21 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-door-7-40-off-futures-accounts/) |
 | 2026-12-16 | AquaFunded: $2.5K Instant Account Entry For $10 | Only $10 | 2026-12-17 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-2-5k-instant-account-10-flash-sale/) |
 | 2026-12-15 | AquaFunded: Every Account At 35% Off | 35% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-christmas-35-off-every-account/) |
